@@ -1,0 +1,3 @@
+id: fin_echec
+condition: danger >= 5
+text: "Une lumière écarlate déchire le ciel. Tu te sens soulevé, tiré vers le haut. Le colis t’échappe, et dans un dernier instant, tu comprends que ce soir, Brume-Fosse appartient à autre chose."

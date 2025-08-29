@@ -1,0 +1,5 @@
+id: message_brume
+text: "Des mots apparaissent dans la vapeur : 'Ne livre pas le colis'. Une voix douce murmure dans ta tête."
+choices:
+- label: "Résister à l’emprise (Esprit)"
+- label: "Répondre à la voix (Cœur)"

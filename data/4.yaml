@@ -1,0 +1,6 @@
+
+id: marche_clandestin
+text: "Des étals couverts de talismans vibrent doucement. Un marchand masqué t’interpelle : 'Tu portes quelque chose… de très précieux.'"
+choices:
+- label: "L’ignorer et passer (Corps)"
+- label: "Mentir sur le contenu (Cœur)"

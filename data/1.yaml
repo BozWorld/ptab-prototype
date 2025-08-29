@@ -1,0 +1,7 @@
+id: intro_contact
+text: "La pluie tombe fine sur Brume-Fosse. L’odeur d’ozone et de sang flotte dans l’air. Ton contact, un vieil alchimiste borgne, te tend un paquet emballé dans du cuir de démon. 'Livré avant l’aube, compris ? Et ne l’ouvre pas.'"
+choices:
+- label: "Accepter sans poser de questions"
+  effects: progression +1
+- label: "Demander ce qu’il y a dedans"
+  effects: danger +1, progression +1

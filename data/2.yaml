@@ -1,0 +1,5 @@
+id: ruelle_maudite
+text: "La brume s’épaissit, et les runes sur les murs s’illuminent. Quelqu’un ou quelque chose t’observe."
+choices:
+- label: "Tracer en force (coeur)"
+- label: "Observer et analyser (Esprit)"

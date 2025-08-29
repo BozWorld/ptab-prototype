@@ -1,0 +1,84 @@
+{
+  "storylets": [
+    {
+      "id": "intro_contact",
+      "text": "La pluie tombe fine sur Brume-Fosse. L’odeur d’ozone et de sang flotte dans l’air. Ton contact, un vieil alchimiste borgne, te tend un paquet emballé dans du cuir de démon. 'Livré avant l’aube, compris ? Et ne l’ouvre pas.'",
+      "choices": [
+        {
+          "label": "Accepter sans poser de questions",
+          "effects": { "progression": 1 }
+        },
+        {
+          "label": "Demander ce qu’il y a dedans",
+          "effects": { "danger": 1, "progression": 1 }
+        }
+      ]
+    },
+    {
+      "id": "ruelle_maudite",
+      "text": "La brume s’épaissit, et les runes sur les murs s’illuminent. Quelqu’un ou quelque chose t’observe.",
+      "choices": [
+        { "label": "Tracer en force", "stat": "corps" },
+        { "label": "Observer et analyser", "stat": "esprit" }
+      ]
+    },
+    {
+      "id": "client_trop_curieux",
+      "text": "Un junkie à la peau marquée de glyphes te bloque le passage. 'Hé… c’est quoi que tu portes là ? J’peux juste toucher ?'",
+      "choices": [
+        { "label": "Le calmer", "stat": "coeur" },
+        { "label": "Le semer", "stat": "corps" }
+      ]
+    },
+    {
+      "id": "marche_clandestin",
+      "text": "Des étals couverts de talismans vibrent doucement. Un marchand masqué t’interpelle : 'Tu portes quelque chose… de très précieux.'",
+      "choices": [
+        { "label": "L’ignorer et passer", "stat": "corps" },
+        { "label": "Mentir sur le contenu", "stat": "coeur" }
+      ]
+    },
+    {
+      "id": "patrouille_occulte",
+      "text": "Deux officiers en manteaux noirs et lanternes d’ombre inspectent les passants. Leurs yeux reflètent la lune comme des miroirs.",
+      "choices": [
+        { "label": "Te fondre dans la foule", "stat": "esprit" },
+        { "label": "Prendre un raccourci dangereux", "stat": "corps" }
+      ]
+    },
+    {
+      "id": "message_brume",
+      "text": "Des mots apparaissent dans la vapeur : 'Ne livre pas le colis'. Une voix douce murmure dans ta tête.",
+      "choices": [
+        { "label": "Résister à l’emprise", "stat": "esprit" },
+        { "label": "Répondre à la voix", "stat": "coeur" }
+      ]
+    },
+    {
+      "id": "rival",
+      "text": "Ton ancien associé, Miro, t’attend au coin d’une rue, main sur la garde de son couteau rituel.",
+      "choices": [
+        { "label": "Négocier", "stat": "coeur" },
+        { "label": "Le surprendre", "stat": "corps" }
+      ]
+    },
+    {
+      "id": "tempete_eclats",
+      "text": "Une pluie d’éclats de verre enflammés s’abat sur la rue, portée par un vent hurlant.",
+      "choices": [
+        { "label": "Courir à travers", "stat": "corps" },
+        { "label": "Trouver un abri sûr", "stat": "esprit" }
+      ]
+    },
+    {
+      "id": "fin_succes",
+      "condition": { "progression_min": 5, "danger_max": 4 },
+      "text": "Tu arrives à la porte marquée d’un pentacle noir. Le client t’attend, sourire carnassier. 'Parfait. Tu as fait vite.' La transaction est brève. Tu pars, le cœur lourd, sans savoir ce que tu viens de libérer dans la ville."
+    },
+    {
+      "id": "fin_echec",
+      "condition": { "danger_min": 5 },
+      "text": "Une lumière écarlate déchire le ciel. Tu te sens soulevé, tiré vers le haut. Le colis t’échappe, et dans un dernier instant, tu comprends que ce soir, Brume-Fosse appartient à autre chose."
+    }
+  ]
+}

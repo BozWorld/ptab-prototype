@@ -1,0 +1,5 @@
+id: patrouille_occulte
+text: "Deux officiers en manteaux noirs et lanternes d’ombre inspectent les passants. Leurs yeux reflètent la lune comme des miroirs."
+choices:
+- label: "Te fondre dans la foule (Esprit)"
+- label: "Prendre un raccourci dangereux (Corps)"

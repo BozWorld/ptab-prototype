@@ -1,0 +1,5 @@
+id: client_trop_curieux
+text: "Un junkie à la peau marquée de glyphes te bloque le passage. 'Hé… c’est quoi que tu portes là ? J’peux juste toucher ?'"
+choices:
+- label: "Le calmer (Coeur)"
+- label: "Le semer (Corps)"

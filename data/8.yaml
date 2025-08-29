@@ -1,0 +1,5 @@
+
+
+id: fin_succes
+condition: progression >= 5 && danger < 5
+text: "Tu arrives à la porte marquée d’un pentacle noir. Le client t’attend, sourire carnassier. 'Parfait. Tu as fait vite.' La transaction est brève. Tu pars, le cœur lourd, sans savoir ce que tu viens de libérer dans la ville."
